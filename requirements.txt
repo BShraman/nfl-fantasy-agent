@@ -1,0 +1,7 @@
+langchain-openai==0.3.32
+langchain-ollama==0.3.7
+langchain-core==0.3.75
+langchain==0.3.27
+polars==1.33.0
+python-dotenv==1.0.0
+langgraph==0.6.7
